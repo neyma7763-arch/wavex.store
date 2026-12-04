@@ -48,7 +48,7 @@ function renderProducts() {
                 <h3 class="product-title">${product.name}</h3>
                 <p class="product-price">${product.price} грн</p>
             </div>
-            <button class="add-btn" onclick="addToCart(${product.id})">В корзину</button>
+            <button class="add-btn" onclick="addToCart(${product.id})">В кошик</button>
         </div>
     `).join('');
 }
@@ -76,7 +76,7 @@ function saveAndUpdateCart() {
 // Отрисовка списка внутри корзины
 function renderCartItems() {
     if (cart.length === 0) {
-        cartItemsContainer.innerHTML = '<p>Корзина пока пуста</p>';
+        cartItemsContainer.innerHTML = '<p>Кошик пустий</p>';
         totalPriceEl.textContent = '0';
         return;
     }
@@ -87,7 +87,7 @@ function renderCartItems() {
         return `
             <div class="cart-item">
                 <span>${item.name} — <b>${item.price} грн</b></span>
-                <button class="remove-btn" onclick="removeFromCart(${index})">Удалить</button>
+                <button class="remove-btn" onclick="removeFromCart(${index})">Очистити</button>
             </div>
         `;
     }).join('');
@@ -104,7 +104,7 @@ orderForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     if (cart.length === 0) {
-        alert('Добавьте хотя бы один товар в корзину!');
+        alert('Додайте товар до кошику!');
         return;
     }
 
@@ -141,7 +141,7 @@ orderForm.addEventListener('submit', async (e) => {
         });
 
         if (response.ok) {
-            alert('Заказ успешно отправлен! Мы скоро свяжемся с вами.');
+            alert('Замовлення успішно відправлено! Ми невдовзі з вами зв’яжемося.');
             cart = [];
             saveAndUpdateCart();
             orderForm.reset();
@@ -150,7 +150,7 @@ orderForm.addEventListener('submit', async (e) => {
             alert('Ошибка отправки. Проверьте BOT_TOKEN и CHAT_ID.');
         }
     } catch (error) {
-        alert('Ошибка сети при отправке заказа.');
+        alert('Помилка мережі при відправленні замовлення.');
         console.error(error);
     }
 });
