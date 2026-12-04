@@ -130,30 +130,29 @@ orderForm.addEventListener('submit', async (e) => {
     // Отправляем запрос в Telegram API
    const url = 'https://api.telegram.org/bot'+ BOT_TOKEN +'/sendMessage';
 
-    try {
-        const response = await fetch(url, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                chat_id: CHAT_ID,
-                text: message,
-                parse_mode: 'HTML'
-            })
-        });
-
-        if (response.ok) {
-            alert('Замовлення успішно відправлено! Ми невдовзі з вами зв’яжемося.');
-            cart = [];
-            saveAndUpdateCart();
-            orderForm.reset();
-            cartModal.classList.add('hidden');
-        } else {
-            alert('Ошибка отправки. Проверьте BOT_TOKEN и CHAT_ID.');
-        }
-    } catch (error) {
-        alert('Помилка мережі при відправленні замовлення.');
-        console.error(error);
+   try {
+    for (const id of CHAT_IDS) {
+      await fetch(url, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          chat_id: id,
+          text: message,
+          parse_mode: 'HTML'
+        })
+      });
     }
+
+    alert('Замовлення успішно відправлено! Ми невдовзі з вами зв’яжемося.');
+    cart = [];
+    saveAndUpdateCart();
+    orderForm.reset();
+    cartModal.classList.add('hidden');
+  } catch (error) {
+    alert('Помилка мережі при відправленні замовлення.');
+    console.error(error);
+  }
+
 });
 
 // Запуск при загрузке страницы
