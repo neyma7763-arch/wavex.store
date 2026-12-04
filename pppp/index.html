@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wavex_shop</title>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header class="header">
+        <div class="container header-content">
+            <h1 class="logo">WAVEX_SHOP</h1>
+            <button id="cart-btn" class="cart-btn">
+                Корзина (<span id="cart-count">0</span>)
+            </button>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Каталог товаров</h2>
+        <div id="products-grid" class="products-grid">
+            <!-- Товары подгрузятся сюда автоматически из script.js -->
+        </div>
+    </main>
+
+    <!-- Модальное окно корзины -->
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Ваша корзина</h3>
+                <button id="close-cart" class="close-btn">&times;</button>
+            </div>
+            
+            <div id="cart-items" class="cart-items"></div>
+            
+            <div class="cart-total">
+                Итого: <span id="total-price">0</span> грн
+            </div>
+
+            <form id="order-form" class="order-form">
+                <h4>Оформление заказа</h4>
+                <input type="text" id="customer-name" placeholder="Ваше имя и фамилия" required>
+                <input type="tel" id="customer-phone" placeholder="Номер телефона" required>
+                <input type="text" id="customer-delivery" placeholder="Город и отделение Новой Почты" required>
+                <button type="submit" class="submit-btn">Отправить заказ</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
