@@ -6,7 +6,7 @@ const CHAT_ID = 'ВСТАВЬТЕ_СЮДА_ВАШ_CHAT_ID';
 const products = [
     {
         id: 1,
-        name: 'Джинсы в стиле AMIRI Pink Logo',
+        name: 'Джинси в стилі AMIRI Pink Logo',
         price: 1699,
         image: 'nof.jpg'},
     {
@@ -16,7 +16,7 @@ const products = [
         image: 'fog.jpg'},
     {
         id: 3,
-        name: 'Джинсы в стиле AMIRI Red Logo',
+        name: 'Джинси в стилі AMIRI Red Logo',
         price: 1699,
         image: 'fop.jpg'  },
     {
