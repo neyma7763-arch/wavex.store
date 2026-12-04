@@ -129,6 +129,7 @@ orderForm.addEventListener('submit', async (e) => {
     // Отправляем запрос в Telegram API
     const url = `https://telegram.org{BOT_TOKEN}/sendMessage`;
 
+
     try {
         const response = await fetch(url, {
             method: 'POST',
