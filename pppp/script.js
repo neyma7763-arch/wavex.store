@@ -1,6 +1,6 @@
 // 1. НАСТРОЙКИ TELEGRAM (Замените на свои данные!)
-const BOT_TOKEN = 'ВСТАВЬТЕ_СЮДА_ТОКЕН_БОТА';
-const CHAT_ID = 'ВСТАВЬТЕ_СЮДА_ВАШ_CHAT_ID';
+const BOT_TOKEN = '9284770318:AAGShQ5XDdqvoOe1bfE0gWktF5rIw0pzO_Q';
+const CHAT_ID = 'const CHAT_IDS = ['1562862176', '987654321'';
 
 // 2. КАТАЛОГ ТОВАРОВ (Меняйте и добавляйте свои)
 const products = [
