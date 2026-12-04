@@ -1,5 +1,5 @@
 // 1. НАСТРОЙКИ TELEGRAM (Замените на свои данные!)
-const BOT_TOKEN = '9284770318:AAEAJeLYXpvZYEO47JXI64p0OGjPXbTCCvw';
+const BOT_TOKEN = '9284770318:AAFNqdkWDoRFFEt2YyXGBKuDwyw46Bs_HzI';
 const CHAT_IDS = ['1562862176', '987654321'];
 
 
