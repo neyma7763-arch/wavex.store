@@ -1,5 +1,5 @@
 // 1. НАСТРОЙКИ TELEGRAM (Замените на свои данные!)
-const BOT_TOKEN = '9284770318:AAGShQ5XDdqvoOe1bfE0gWktF5rIw0pzO_Q';
+const BOT_TOKEN = '9284770318:AAEAJeLYXpvZYEO47JXI64p0OGjPXbTCCvw';
 const CHAT_ID = '1562862176';
 
 // 2. КАТАЛОГ ТОВАРОВ (Меняйте и добавляйте свои)
@@ -127,7 +127,7 @@ orderForm.addEventListener('submit', async (e) => {
     message += `\n💰 <b>Итого: ${total} грн</b>`;
 
     // Отправляем запрос в Telegram API
-   const url = 'https://telegram.org' + BOT_TOKEN + '/sendMessage';
+   const url = 'https://api.telegram.org/bot'+ BOT_TOKEN +'/sendMessage';
 
     try {
         const response = await fetch(url, {
