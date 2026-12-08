@@ -40,18 +40,37 @@ const cartCount = document.getElementById('cart-count');
 const totalPriceEl = document.getElementById('total-price');
 const orderForm = document.getElementById('order-form');
 
-// Отрисовка товаров на странице
+let currentCategory = 'all';
+
+function filterProducts(category, btnElement) {
+  currentCategory = category;
+
+  document.querySelectorAll('.cat-btn').forEach(btn => btn.classList.remove('active'));
+  if (btnElement) btnElement.classList.add('active');
+
+  renderProducts();
+}
+
 function renderProducts() {
-    productsGrid.innerHTML = products.map(product => `
-        <div class="product-card">
-            <div>
-                <img src="${product.image}" alt="${product.name}">
-                <h3 class="product-title">${product.name}</h3>
-                <p class="product-price">${product.price} грн</p>
-            </div>
-            <button class="add-btn" onclick="addToCart(${product.id})">В кошик</button>
-        </div>
-    `).join('');
+  const filtered = currentCategory === 'all'
+    ? products
+    : products.filter(item => item.category === currentCategory);
+
+  if (filtered.length === 0) {
+    productsGrid.innerHTML = '<p style="color: white; font-size: 18px; font-weight: bold;">У цій категорії поки немає товарів.</p>';
+    return;
+  }
+
+  productsGrid.innerHTML = filtered.map(product => `
+    <div class="product-card">
+      <div>
+        <img src="${product.image}" alt="${product.name}">
+        <h3 class="product-title">${product.name}</h3>
+        <p class="product-price">${product.price} грн</p>
+      </div>
+      <button class="add-btn" onclick="addToCart(${product.id})">В кошик</button>
+    </div>
+  `).join('');
 }
 
 // Добавление товара в корзину
