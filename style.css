@@ -273,3 +273,66 @@ body {
 .product-card button:hover, .add-to-cart:hover {
   background-color: #333333 !important;
 }
+/* Розміщення: меню ліворуч, товари праворуч */
+.shop-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+/* Ліва колонка з кнопками */
+.sidebar {
+  display: flex;
+  flex-direction: column; /* Вибудовує кнопки в стовпчик */
+  gap: 10px;
+  min-width: 220px; /* Ширина бокової панелі */
+  position: sticky;
+  top: 20px; /* Щоб меню плавно їхало при прокручуванні вниз */
+}
+
+/* Стиль кожної кнопки в стовпчику */
+.cat-btn {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 12px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 14px;
+  text-align: left; /* Текст притиснутий до лівого краю кнопки */
+  transition: 0.2s;
+}
+
+.cat-btn:hover {
+  background-color: #333333;
+  transform: translateX(4px); /* Легкий зсув вправо при наведенні */
+}
+
+/* Активна (обрана) категорія */
+.cat-btn.active {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Щоб блок із товарами займав всю решту ширини праворуч */
+.products-grid {
+  flex: 1;
+}
+
+/* Адаптація для телефонів (меню стає зверху, щоб не стискати картки) */
+@media (max-width: 768px) {
+  .shop-layout {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .cat-btn {
+    text-align: center;
+  }
+}
