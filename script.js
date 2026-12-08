@@ -9,23 +9,32 @@ const products = [
         id: 1,
         name: 'Джинси в стилі AMIRI Pink Logo',
         price: 1699,
-        image: 'nof.jpg'},
+        image: 'nof.jpg',
+        category: 'pants'
+    },
     {
         id: 2,
         name: 'Джинси AMIRI Black',
         price: 1699,
-        image: 'fog.jpg'},
+        image: 'fog.jpg',
+        category: 'pants'
+    },
     {
         id: 3,
         name: 'Джинси в стилі AMIRI Red Logo',
         price: 1699,
-        image: 'fop.jpg'  },
+        image: 'fop.jpg',
+        category: 'pants'
+    },
     {
         id: 4,
         name: 'Джинси AMIRI',
         price: 1699,
-        image: 'fob.jpg'    }
+        image: 'fob.jpg',
+        category: 'pants'
+    }
 ];
+
 
 // Загружаем корзину из памяти браузера или создаем пустую
 let cart = JSON.parse(localStorage.getItem('myShopCart')) || [];
