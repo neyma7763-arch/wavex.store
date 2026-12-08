@@ -32,6 +32,34 @@ const products = [
         price: 1699,
         image: 'fob.jpg',
         category: 'jeans'
+    },
+     {
+        id: 5,
+        name: 'Ремінь Hermes',
+        price: 699,
+        image: 'qw.jpg',
+        category: 'belts'
+    },
+    {
+        id: 6,
+        name: 'Ремінь Amiri',
+        price: 699,
+        image: 'er.jpg',
+        category: 'belts'
+    },
+    {
+        id: 7,
+        name: 'Ремінь Versace',
+        price: 699,
+        image: 'ty.jpg',
+        category: 'belts'
+    },
+    {
+        id: 8,
+        name: 'Ремінь Valentino',
+        price: 699,
+        image: 'ui.jpg',
+        category: 'belts'
     }
 ];
 
