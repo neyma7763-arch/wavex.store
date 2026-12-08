@@ -7,11 +7,12 @@
 
 body {
   background-image: url('fon.jpg'); /* Путь к вашей картинке */
-  background-size: cover; /* Растягивает картинку на весь экран без искажений */
-  background-position: center; /* Центрирует изображение */
-  background-repeat: no-repeat; /* Запрещает повторение картинки плиткой */
+    background-size: 115% auto; /* Трохи збільшуємо, щоб при русі вбоки не з'являлися краї */
+    background-position: 50% 0px;
+    background-repeat: repeat-y; /* Дозволяє хвилям безкінечно тягнутися вниз */
+    background-attachment: fixed;
+    transition: background-position 0.08s ease-out; /* Робить рух максимально плавним */
 }
-
 .container {
     max-width: 1100px;
     margin: 0 auto;
