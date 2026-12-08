@@ -19,12 +19,27 @@
         </div>
     </header>
 
-    <main class="container">
-        <h2 class="section-title">Каталог товарів</h2>
-        <div id="products-grid" class="products-grid">
-            <!-- Товары подгрузятся сюда автоматически из script.js -->
-        </div>
-    </main>
+<main class="container">
+  <h2 class="section-title">Каталог товарів</h2>
+
+  <div class="shop-layout">
+    <!-- Бокова панель з кнопками ліворуч -->
+    <aside class="sidebar">
+      <button class="cat-btn active" onclick="filterProducts('all', this)">Всі товари</button>
+      <button class="cat-btn" onclick="filterProducts('pants', this)">Штани</button>
+      <button class="cat-btn" onclick="filterProducts('hoodies', this)">Кофти (світшоти, худі)</button>
+      <button class="cat-btn" onclick="filterProducts('jackets', this)">Пуховики</button>
+      <button class="cat-btn" onclick="filterProducts('shoes', this)">Взуття</button>
+      <button class="cat-btn" onclick="filterProducts('hats', this)">Шапки</button>
+      <button class="cat-btn" onclick="filterProducts('belts', this)">Ремені</button>
+      <button class="cat-btn" onclick="filterProducts('gadgets', this)">Гаджети</button>
+    </aside>
+
+    <!-- Сітка товарів праворуч (залиш тут свій старий div для товарів!) -->
+    <div id="products-container" class="products-grid"></div>
+  </div>
+</main>
+
 
     <!-- Модальное окно корзины -->
     <div id="cart-modal" class="modal hidden">
