@@ -7,11 +7,12 @@
 
 body {
   background-image: url('fon.jpg'); /* Путь к вашей картинке */
-    background-size: 115% auto; /* Трохи збільшуємо, щоб при русі вбоки не з'являлися краї */
-    background-position: 50% 0px;
-    background-repeat: repeat-y; /* Дозволяє хвилям безкінечно тягнутися вниз */
+    background-image: url('fon.jpg');
+    background-size: 120% 130%; /* Трохи збільшуємо по ширині та висоті, щоб був запас для руху */
+    background-position: 50% 50%;
+    background-repeat: no-repeat; /* Прибираємо стик */
     background-attachment: fixed;
-    transition: background-position 0.08s ease-out; /* Робить рух максимально плавним */
+    transition: background-position 0.1s ease-out;
 }
 .container {
     max-width: 1100px;
