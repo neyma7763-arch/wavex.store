@@ -213,14 +213,15 @@ orderForm.addEventListener('submit', async (e) => {
 window.addEventListener('scroll', () => {
     const scrollY = window.scrollY;
     
-    // Вертикальний рух фону (повільніший за скрол для ефекту глибини)
-    const posY = -(scrollY * 0.35);
+    // Плавний рух вгору-вниз у межах від 0% до 100% без розривів
+    const posY = 50 + Math.cos(scrollY * 0.005) * 40;
     
     // Хвилясте погойдування вліво-вправо при прокручуванні
-    const waveX = 50 + Math.sin(scrollY * 0.007) * 6;
+    const waveX = 50 + Math.sin(scrollY * 0.007) * 40;
     
-    document.body.style.backgroundPosition = `${waveX}% ${posY}px`;
+    document.body.style.backgroundPosition = `${waveX}% ${posY}%`;
 });
+
 
 // Запуск при загрузке страницы
 renderProducts();
