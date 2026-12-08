@@ -248,3 +248,28 @@ body {
   color: #ffffff !important;
   text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.9);
 }
+/* Біла кнопка "Кошик" у верхній шапці */
+.cart-btn {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+/* Легке затемнення кнопки "Кошик" при наведенні мишки */
+.cart-btn:hover {
+  background-color: #e0e0e0 !important;
+}
+
+/* Чорні кнопки "В кошик" у картках товарів */
+.product-card button, .add-to-cart {
+  background-color: #111111 !important;
+  color: #ffffff !important;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+/* Плавна зміна кольору кнопки "В кошик" при наведенні мишки */
+.product-card button:hover, .add-to-cart:hover {
+  background-color: #333333 !important;
+}
