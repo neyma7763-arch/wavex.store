@@ -10,28 +10,28 @@ const products = [
         name: 'Джинси в стилі AMIRI Pink Logo',
         price: 1699,
         image: 'nof.jpg',
-        category: 'pants'
+        category: 'jeans'
     },
     {
         id: 2,
         name: 'Джинси AMIRI Black',
         price: 1699,
         image: 'fog.jpg',
-        category: 'pants'
+        category: 'jeans'
     },
     {
         id: 3,
         name: 'Джинси в стилі AMIRI Red Logo',
         price: 1699,
         image: 'fop.jpg',
-        category: 'pants'
+        category: 'jeans'
     },
     {
         id: 4,
         name: 'Джинси AMIRI',
         price: 1699,
         image: 'fob.jpg',
-        category: 'pants'
+        category: 'jeans'
     }
 ];
 
