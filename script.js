@@ -61,6 +61,34 @@ const products = [
         image: 'ui.jpg',
         category: 'belts'
     }
+    {
+        id: 9,
+        name: 'Кофта Hellstar',
+        price: 1349,
+        image: 'op.jpg',
+        category: 'hoodies'
+    },
+    {
+        id: 10,
+        name: 'Кофта Stone Island and Supreme',
+        price: 1699,
+        image: 'as.jpg',
+        category: 'hoodies'
+    },
+    {
+        id: 11,
+        name: 'Кофта Peace in War',
+        price: 1699,
+        image: 'df.jpg',
+        category: 'hoodies'
+    },
+    {
+        id: 12,
+        name: 'Кофта Philipp Plein Lil Boo',
+        price: 1699,
+        image: 'gh.jpg',
+        category: 'hoodies'
+    },
 ];
 
 
