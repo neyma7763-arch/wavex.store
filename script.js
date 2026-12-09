@@ -88,7 +88,7 @@ const products = [
         price: 1699,
         image: 'gh.jpg',
         category: 'hoodies'
-    },
+    }
 ];
 
 
