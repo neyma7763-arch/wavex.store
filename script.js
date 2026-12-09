@@ -60,7 +60,7 @@ const products = [
         price: 699,
         image: 'ui.jpg',
         category: 'belts'
-    }
+    },
     {
         id: 9,
         name: 'Кофта Hellstar',
